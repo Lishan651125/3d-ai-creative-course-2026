@@ -1113,6 +1113,37 @@ button {
   transform: translateY(-1px);
 }
 
+.ext-pill-u2 {
+  background: var(--accent-u2);
+  border-color: var(--accent-u2);
+  color: #ffffff;
+}
+
+.ext-pill-u2:hover {
+  background: var(--accent-u2);
+  border-color: var(--accent-u2);
+  color: #ffffff;
+  filter: brightness(1.08);
+}
+
+[data-theme="dark"] .ext-pill-u2,
+[data-theme="dark"] .ext-pill-u2:hover {
+  color: #0b162d;
+}
+
+.showcase-hero-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 24px 26px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--accent-u2-soft), var(--surface));
+  border: 1px solid var(--accent-u2-border);
+  box-shadow: var(--shadow-sm);
+}
+
 .section-heading {
   display: flex;
   align-items: center;
@@ -3256,6 +3287,7 @@ kbd {
     <a href="#cc-by-guide">單元一｜CC BY 4.0 授權小教室</a>
     <a href="#unit2">單元二｜Coohom 室內設計與平面圖尺寸</a>
     <a href="#coohom-render">單元二｜即時渲染／經典渲染與 360° 全景</a>
+    <a href="#coohom-showcase">單元二｜實作成品線上展示</a>
     <a href="#unit3">單元三｜免費 3D 模型庫與整合應用</a>
     <div class="mobile-drawer-divider"></div>
     <a class="mobile-special-link" href="https://one.google.com/ai-student?g1_landing_page=75" target="_blank" rel="noopener noreferrer">🎓 Gemini大學生方案 ↗</a>
@@ -3397,6 +3429,7 @@ kbd {
             <li><a class="toc-link" data-accent="u2" href="#coohom-furniture"><span class="toc-dot"></span>家具、地台與瓷磚飾面</a></li>
             <li><a class="toc-link" data-accent="u2" href="#coohom-render"><span class="toc-dot"></span>即時渲染 vs 經典渲染</a></li>
             <li><a class="toc-link" data-accent="u2" href="#coohom-pano"><span class="toc-dot"></span>360° 全景圖／智能視圖</a></li>
+            <li><a class="toc-link" data-accent="u2" href="#coohom-showcase"><span class="toc-dot"></span>單元二實作成品範例</a></li>
           </ul>
         </div>
 
@@ -4220,6 +4253,7 @@ kbd {
           <h2>單元二：Coohom — 依平面圖進行室內設計</h2>
           <p>拿到老師提供的室內平面圖（含尺寸），在 Coohom 中建立空間、擺放家具模型，互動檢視設計結果，並輸出渲染圖片、360° 全景圖或 720° VR 導覽。</p>
           <div class="unit-links">
+            <a class="ext-pill ext-pill-u2" href="https://www.coohom.com/pub/saas/apps/share/nmcvtzakqrg64aabbi888888" target="_blank" rel="noopener noreferrer">🏠 單元二實作成品（線上互動展示）↗</a>
             <a class="ext-pill" href="https://www.coohom.com/" target="_blank" rel="noopener noreferrer">Coohom 官方網站 ↗</a>
             <a class="ext-pill" href="https://www.coohom.com/helpcenter/" target="_blank" rel="noopener noreferrer">Coohom 說明中心 ↗</a>
           </div>
@@ -4654,6 +4688,23 @@ kbd {
               </div>
             </article>
           </div>
+        </div>
+
+        <!-- Unit 2 Finished Showcase Card -->
+        <div id="coohom-showcase" class="showcase-hero-card">
+          <div>
+            <span class="sub-badge u2" style="margin-bottom:8px;">單元二實作成品示範</span>
+            <h3 style="margin:4px 0 6px;font-size:1.22rem;">Coohom 室內設計實作成品（線上互動展示）</h3>
+            <p style="margin:0 0 8px;color:var(--ink-secondary);font-size:0.92rem;max-width:58ch;">
+              點選右側按鈕即可開啟本單元依全屋平面圖（<code>13735 × 8557 mm</code>）實際完成的 Coohom 互動空間成品，自由環視各區家具配置、材質與燈光效果。
+            </p>
+            <div style="font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-muted);word-break:break-all;">
+              分享網址：<a href="https://www.coohom.com/pub/saas/apps/share/nmcvtzakqrg64aabbi888888" target="_blank" rel="noopener noreferrer">https://www.coohom.com/pub/saas/apps/share/nmcvtzakqrg64aabbi888888</a>
+            </div>
+          </div>
+          <a class="btn btn-u2" href="https://www.coohom.com/pub/saas/apps/share/nmcvtzakqrg64aabbi888888" target="_blank" rel="noopener noreferrer">
+            🏠 開啟單元二實作成品 ↗
+          </a>
         </div>
       </section>
 
